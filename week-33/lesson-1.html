@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>World History | Crossing the Rubicon</title>
+
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .gloss { position: relative; border-bottom: 1px dotted #2196D0; font-weight: 600; color: #0E1C42; cursor: help; }
+    .gloss:hover .gloss-tip, .gloss:focus .gloss-tip, .gloss.gloss-open .gloss-tip { display: block; }
+    .gloss-tip { display: none; position: absolute; left: 0; bottom: 100%; margin-bottom: 8px; width: 260px; max-width: 70vw; background: #0E1C42; color: #fff; font-weight: normal; font-size: 13px; line-height: 1.5; padding: 10px 12px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,0.25); z-index: 20; }
+    .gloss-tip .gloss-pron { color: #55C8E8; display: block; margin-bottom: 4px; font-style: italic; }
+    .gloss-audio { display: inline-flex; align-items: center; justify-content: center; border: none; background: none; cursor: pointer; font-size: 12px; padding: 0 0 0 2px; vertical-align: middle; color: #1B6A94; }
+    .gloss-audio:hover { color: #0E1C42; }
+    .glossary-box, .map-card, .figure-card, .people-card, .city-card, .tech-card, .battle-card { background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .glossary-box ul { margin: 8px 0 0 0; padding-left: 20px; }
+    .glossary-box li { margin-bottom: 8px; font-size: 15px; color: #1a2340; line-height: 1.5; }
+    .map-card img, .figure-card img, .people-card img, .city-card img, .tech-card img, .battle-card img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 10px 0; }
+    .callout-label { font-size: 11px; color: #c7922c; letter-spacing: 0.4px; margin-bottom: 10px; }
+    .img-credit { font-size: 11px; color: #8a94ab; margin-top: 4px; }
+</style>
+<link rel="stylesheet" href="../shared/widgets.css" />
+</head>
+<body>
+<div class="canvas-frame">
+
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">WORLD HISTORY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter</div>
+        <div style="font-size: 17px; color: #0e1c42;">Quarter 4</div>
+        <div style="font-size: 12px; color: #666;">The Republic Falls: Caesar</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Day</div>
+        <div style="font-size: 17px; color: #0e1c42;">Monday</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Topic</div>
+        <div style="font-size: 17px; color: #0e1c42; font-style: italic;">Crossing the Rubicon</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     OPTIMA READ-ALOUD PLAYER : drop-in snippet for GitHub-hosted lesson pages
+     ═══════════════════════════════════════════════════════════════════════
+
+     WHAT IT DOES
+       Adds a "Listen" player that reads the page aloud using the browser's
+       built-in Web Speech API (no accounts, no API keys, works offline once
+       the page is loaded). The paragraph currently being read is highlighted
+       in pale gold and scrolled into view. Works inside a Canvas iframe.
+
+     WHERE TO PASTE
+       Into any GitHub-hosted Optima lesson page (the full-HTML-document kind,
+       NOT Canvas RCE pages : the RCE strips <script>). Paste this whole block
+       just inside the body wrapper, right BEFORE the first content card.
+
+     OPTIONS
+       • Add  data-ra-skip  to any element the reader should NOT read
+         (e.g. the local preview banner, decorative text, answer keys).
+       • Add  data-readaloud-root  to one container to limit reading to it.
+         Default scope: the .canvas-frame wrapper, else <body>.
+
+     NOTES
+       • The player never reads itself, <button> labels, or hidden elements
+         (so unrevealed widget feedback stays unread until shown).
+       • If the browser has no speech voices, the player disables itself
+         with a friendly message instead of breaking the page.
+-->
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD: LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] : one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] : one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+
+    <div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+        <div style="font-size: 22px; color: #0e1c42; margin-bottom: 4px;">Crossing the Rubicon</div>
+        <div style="font-size: 16px; color: #666;">Lesson</div>
+        <div style="font-size: 13px; margin-top: 10px;">&#8592; Start here: this module's Check-In</div>
+    </div>
+
+    <div class="glossary-box">
+        <div class="callout-label">&#128214; GLOSSARY OF SUBJECT VOCABULARY</div>
+        <div style="font-size: 14px; color: #1a2340;">There are some vocabulary words in this lesson worth reviewing. Tap or hover any highlighted word in the text for a quick reminder, or use the list below.</div>
+        <ul>
+            <li><span class="gloss" tabindex="0">civil war<button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'SIV ul wor')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">SIV-ul WOR</span>A war between groups of people who live in the same country.</span></span></li>
+            <li><span class="gloss" tabindex="0">tribune<button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'TRIB yoon')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">TRIB-yoon</span>A Roman officer elected to protect the rights of ordinary citizens.</span></span></li>
+            <li><span class="gloss" tabindex="0">triumvirate<button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'try UM vur it')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">try-UM-vur-it</span>A group of three men who share power.</span></span></li>
+            <li><span class="gloss" tabindex="0">veteran<button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'VET er un')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">VET-er-un</span>A soldier who has served for many years and has left the army.</span></span></li>
+        </ul>
+    </div>
+
+    <div class="map-card">
+        <div class="callout-label">&#128506;&#65039; GEOGRAPHICAL GLOSSARY</div>
+        <div style="font-size: 14px; color: #444;"><strong>Rubicon</strong> (ROO-bih-kon): the small river that marked the border of Italy, which Caesar crossed in 49 BC. <strong>Rome</strong> (rohm): the capital, which the Senate left without a fight. <strong>Pharsalus</strong> (far-SAY-lus): the Greek plain where Caesar beat Pompey in 48 BC. <strong>Alexandria</strong> (al-ig-ZAN-dree-uh): the great Egyptian port city where Pompey's rival Caesar met Cleopatra. <strong>Thapsus</strong> (THAP-sus): the battle site in North Africa where Caesar won in 46 BC. <strong>Munda</strong> (MUN-duh): the battle site in Spain where the last Pompeian army fell in 45 BC.</div>
+    </div>
+
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128214; TODAY'S FOCUS</div>
+        <div style="font-size: 20px; color: #0e1c42; font-style: italic; margin-bottom: 10px;">Could Caesar have turned back at the Rubicon?</div>
+        <p style="font-size: 18px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">One small river, one legion, and one choice. Today you will follow Caesar from the Senate's order to his victory in a civil war, and ask whether it had to happen.</p>
+    </div>
+
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div class="callout-label">&#127919; BY THE END OF THIS LESSON YOU WILL BE ABLE TO&hellip;</div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> explain why the Senate ordered Caesar to give up his army.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> describe what happened at the Rubicon.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> explain how Caesar won the civil war.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">4</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> describe how Caesar's own story and Plutarch's story are different.</div>
+        </div>
+    </div>
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div class="callout-label">&#128203; WHAT YOU NEED FOR THIS LESSON</div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">This lesson page.</div>
+        </div>
+    </div>
+
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; <strong>Two Men and a Senate</strong></div>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">A small river. A single legion. An order from Rome's leaders to give up his army and come home. In 49 BC, Caesar stood on the bank and had to choose. Whatever he chose, Rome would never be the same. Was the choice his alone, or had Rome's leaders already made it for him?</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">In 54 BC, Caesar's daughter Julia died. She had been the wife of Pompey, and her marriage had helped hold the two men together. A year later Crassus was killed by the Parthians, and the <span class="gloss" tabindex="0"><strong>triumvirate</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'try UM vur it')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">try-UM-vur-it</span>A group of three men who share power.</span></span> was broken. Only Pompey and Caesar were left.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Pompey now drew close to the Senate. Pompey had his own reasons. In 52 BC, riots in Rome had grown so bad that the Senate made him the only consul, which broke the old rules. He now stood as the Senate's protector. He and Caesar had once been friends, but old friendships were hard to keep in such a time. Many senators feared Caesar and his army in Gaul. They also remembered that the Republic had rules, and Caesar had bent most of them. Caesar needed to come home and run for consul again. But as soon as his command ended, his enemies could take him to court for what he had done as consul. A man in court could be ruined, even exiled.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">So Caesar asked for a way out. He wanted to run for consul while still in Gaul, with his army. The Senate said no. In early 49 BC it ordered him to give up his army and come home as a private man. Two <span class="gloss" tabindex="0"><strong>tribunes</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'TRIB yoon')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">TRIB-yoon</span>A Roman officer elected to protect the rights of ordinary citizens.</span></span> who tried to speak for Caesar were threatened and fled to his camp.</p>
+    </div>
+
+    <div class="optima-widget ow-decide">
+        <div class="widget-kicker">&#127919; TRY IT: The Senate's Order</div>
+        <div class="widget-question">You are Caesar in early 49 BC. The Senate has ordered you to give up your army and come home as a private man. At home, your enemies could take you to court and even have you exiled. What do you do?</div>
+        <div class="widget-options">
+            <button data-result="You would avoid war. But your enemies could take you to court, and a man in court could be ruined or exiled.">Obey, and go home without the army</button>
+            <button data-result="You would not face the court right away. But a governor was not allowed to lead an army past that line, and doing so means war on Rome.">Lead a legion over the Rubicon</button>
+        </div>
+        <div class="widget-feedback"></div>
+        <div class="ow-after ow-reveal-body" style="display:none">What happened: In January of 49 BC, Caesar crossed the Rubicon with one legion.</div>
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; <strong>The Rubicon</strong></div>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">The Rubicon was a small river that marked the border between Gaul and Italy. A governor was not allowed to lead an army past that line. To do so was to make war on Rome.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">In January of 49 BC, Caesar had only one legion with him. He stood at the river. According to the writer Plutarch, he hesitated for a long time and talked over the choice with his friends. Then he crossed. Another ancient writer says he cried out <span class="gloss" tabindex="0"><strong>the die is cast</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'AH lay uh YAHK tah est')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">AH-lay-uh YAHK-tah EST</span>A Latin saying that Caesar is reported to have spoken at the Rubicon.</span></span> (<em>alea iacta est</em>), meaning there was no going back. We cannot be sure he said it. But the words fit the moment.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Here is the key question. Could he have turned back? He could, and he would have faced court and perhaps exile. Could the Senate have let him run for consul? It could, and the war might have been avoided. Neither side wanted to give way, and each thought the other was the aggressor. That is how most wars begin. Think about the choices on both sides. Each could have stepped back and neither did. The Republic did not die because of one river. It died because Roman leaders had spent years refusing to trust one another.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Notice how the two sides tell the story. Caesar, in his own book on the war, says he was defending his honor and the tribunes' rights. Plutarch, who wrote about 150 years later, makes the crossing a dramatic gamble. Each version is shaped by what the writer wanted readers to feel.</p>
+    </div>
+
+    <div class="glossary-box">
+        <div class="callout-label">&#127963;&#65039; FOREIGN LANGUAGE VOCABULARY</div>
+        <ul>
+            <li><span class="gloss" tabindex="0"><strong>Cleopatra</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'klee oh PAT ruh')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">klee-oh-PAT-ruh</span>The Greek-speaking queen of Egypt, a descendant of one of Alexander's generals.</span></span> (<em>Cleopatra VII</em>), said klee-oh-PAT-ruh: The Greek-speaking queen of Egypt, a descendant of one of Alexander's generals.</li>
+            <li><span class="gloss" tabindex="0"><strong>Ptolemy XIII</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'TOL uh mee')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">TOL-uh-mee</span>The boy king of Egypt, who ruled beside his sister Cleopatra.</span></span> (<em>Ptolemy</em>), said TOL-uh-mee: The boy king of Egypt, who ruled beside his sister Cleopatra.</li>
+            <li><span class="gloss" tabindex="0"><strong>Cato</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'MAR kus POR shus KAY toh')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">MAR-kus POR-shus KAY-toh</span>A strict, honest senator who sided with Pompey and refused to bow to Caesar.</span></span> (<em>Marcus Porcius Cato</em>), said MAR-kus POR-shus KAY-toh: A strict, honest senator who sided with Pompey and refused to bow to Caesar.</li>
+            <li><span class="gloss" tabindex="0"><strong>the die is cast</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'AH lay uh YAHK tah est')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">AH-lay-uh YAHK-tah EST</span>A Latin saying that Caesar is reported to have spoken at the Rubicon.</span></span> (<em>alea iacta est</em>), said AH-lay-uh YAHK-tah EST: A Latin saying that Caesar is reported to have spoken at the Rubicon.</li>
+        </ul>
+    </div>
+
+    <div class="optima-widget ow-sort" data-done="All five sorted. Each version is shaped by what the writer wanted readers to feel.">
+        <div class="widget-kicker">&#127919; TRY IT: Two Tellings of the Same Crossing</div>
+        <div class="widget-question">Tap an item, then tap the version it describes.</div>
+        <div class="ow-pool">
+            <button class="ow-chip" data-i="0" data-bin="0" data-why="Yes. He told it as a defense of himself." data-hint="Which writer had something to defend?">Says he acted for his own honor and for the tribunes.</button>
+            <button class="ow-chip" data-i="1" data-bin="1" data-why="Yes. He was not there." data-hint="Which writer lived much later?">Wrote about 150 years later.</button>
+            <button class="ow-chip" data-i="2" data-bin="1" data-why="Yes. This writer wanted readers to feel the drama." data-hint="Which writer told it as a gamble?">Tells it as a risky throw of the dice.</button>
+            <button class="ow-chip" data-i="3" data-bin="0" data-why="Yes. Caesar wrote about his own war." data-hint="Which writer was the main actor?">Was written by the man who made the crossing.</button>
+            <button class="ow-chip" data-i="4" data-bin="1" data-why="Yes. This version has him thinking it over with friends first." data-hint="Which version has the dramatic pause?">Shows Caesar hesitating for a long time before he crossed.</button>
+        </div>
+        <div class="ow-bins">
+            <div class="ow-bin" data-bin="0"><button class="ow-bin-btn">Caesar's own book</button><ul class="ow-bin-items"></ul></div>
+            <div class="ow-bin" data-bin="1"><button class="ow-bin-btn">Plutarch</button><ul class="ow-bin-items"></ul></div>
+        </div>
+        <div class="widget-feedback"></div>
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; <strong>A Quick Victory</strong></div>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Pompey and most of the Senate fled Rome. They had more soldiers on paper, but those soldiers were far off or not yet trained. Caesar's army marched fast, and towns opened their gates to him. In a few weeks he held all of Italy. He did not rule through terror. He pardoned many captured enemies, and this made him popular. <span class="gloss" tabindex="0"><strong>Cato</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'MAR kus POR shus KAY toh')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">MAR-kus POR-shus KAY-toh</span>A strict, honest senator who sided with Pompey and refused to bow to Caesar.</span></span>, the strictest senator, would not accept any pardon and kept fighting.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Pompey took his army to Greece. In 48 BC the armies met at Pharsalus. Pompey had far more men, but Caesar's <span class="gloss" tabindex="0"><strong>veterans</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'VET er un')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">VET-er-un</span>A soldier who has served for many years and has left the army.</span></span> were steady. They had fought together for years. Pompey's horsemen charged, and they were turned back by a hidden line of Caesar's best foot soldiers. Then Pompey's army broke and ran. Caesar's tactics won the day. Pompey escaped and sailed to Egypt, hoping the young king would help him.</p>
+    </div>
+
+    <div class="optima-widget ow-select">
+        <div class="widget-kicker">&#127919; TRY IT: The Civil War Begins</div>
+        <div class="widget-question">Choose the best answer for each question.</div>
+        <div class="widget-row" data-correct="0" data-right="Yes. Pompey had far more men, but Caesar's veterans were steady." data-wrong="Think about the battle in Greece.">
+            <div class="widget-row-prompt">Where did the main armies meet in 48 BC?</div>
+            <div class="widget-options">
+                <button data-choice="0">Pharsalus</button>
+                <button data-choice="1">Thapsus</button>
+                <button data-choice="2">Munda</button>
+            </div>
+        </div>
+        <div class="widget-row" data-correct="1" data-right="Right. Caesar's steady veterans, with a hidden line in reserve, held firm." data-wrong="Think about which side had soldiers who knew each other well from years of war.">
+            <div class="widget-row-prompt">Who won that battle?</div>
+            <div class="widget-options">
+                <button data-choice="0">Pompey</button>
+                <button data-choice="1">Caesar</button>
+            </div>
+        </div>
+        <div class="widget-row" data-correct="1" data-right="Yes. Towns opened their gates to him." data-wrong="Think about how the towns responded.">
+            <div class="widget-row-prompt">How did Caesar treat Italy when he took it?</div>
+            <div class="widget-options">
+                <button data-choice="0">He ruled through terror</button>
+                <button data-choice="1">He did not rule through terror</button>
+                <button data-choice="2">He burned its towns</button>
+            </div>
+        </div>
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; <strong>Alexandria</strong></div>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">The advisers of the boy king <span class="gloss" tabindex="0"><strong>Ptolemy XIII</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'TOL uh mee')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">TOL-uh-mee</span>The boy king of Egypt, who ruled beside his sister Cleopatra.</span></span> did not want to be caught in a Roman quarrel. As Pompey stepped ashore, he was killed. When Caesar arrived days later, they proudly presented him with Pompey's head. Caesar is said to have been horrified, and to have wept.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Caesar stayed in Alexandria. The king was fighting a war with his sister <span class="gloss" tabindex="0"><strong>Cleopatra</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'klee oh PAT ruh')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">klee-oh-PAT-ruh</span>The Greek-speaking queen of Egypt, a descendant of one of Alexander's generals.</span></span>, who was about twenty-one. She had herself smuggled into Caesar's rooms, and the two soon joined forces. Caesar was cut off for months by the king's army, but he won in the end and put Cleopatra on the throne. She later had a son, whom she said was Caesar's. The queen's wealth and ships would matter a great deal later.</p>
+    </div>
+
+    <div class="optima-widget ow-flip-w">
+        <div class="widget-kicker">&#127919; TRY IT: Pompey's End</div>
+        <div class="widget-question">Tap each card to flip it and recall what happened.</div>
+        <div class="ow-flip" tabindex="0"><div class="ow-flip-front">Pompey</div><div class="ow-flip-back">Was killed on landing in Egypt by advisers of the young king, who wanted to stay out of Rome's quarrel.</div></div>
+        <div class="ow-flip" tabindex="0"><div class="ow-flip-front">Caesar</div><div class="ow-flip-back">When he was presented with Pompey's head, he is said to have been horrified and to have wept.</div></div>
+        <div class="ow-flip" tabindex="0"><div class="ow-flip-front">Cleopatra</div><div class="ow-flip-back">The king's sister, about twenty-one. She had herself smuggled into Caesar's rooms, and the two joined forces.</div></div>
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; <strong>The Last Armies</strong></div>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Pompey's supporters had not given up. In 46 BC, Caesar beat their army at Thapsus in North Africa. Cato took his own life rather than live under Caesar. In 45 BC, at Munda in Spain, Caesar crushed the last Pompeian army in a hard fight.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Now every rival was beaten. The <span class="gloss" tabindex="0"><strong>civil war</strong><button class="gloss-audio" aria-label="Play pronunciation" onclick="speakGloss(event,'SIV ul wor')">&#128266;</button><span class="gloss-tip"><span class="gloss-pron">SIV-ul WOR</span>A war between groups of people who live in the same country.</span></span> was over. Caesar had held the greatest army in Rome and used it against the Senate, and he had won. The Republic had never faced a man like this. It had rules for kings, for consuls, and for dictators who served a few months. It had no rule for a man who needed none.</p>
+    </div>
+
+    <div class="optima-widget ow-order" data-next="0" data-nudge="Not that one yet. Think about what had to happen first." data-done="In order. Four years of civil war ended with every army against Caesar beaten.">
+        <div class="widget-kicker">&#127919; TRY IT: From the Rubicon to Munda</div>
+        <div class="widget-question">Tap the events in the order they happened, from first to last.</div>
+        <div class="ow-pool">
+            <button class="ow-chip" data-i="0" data-pos="3">Caesar puts Cleopatra on the throne of Egypt.</button>
+            <button class="ow-chip" data-i="1" data-pos="1">Caesar crosses the Rubicon with one legion.</button>
+            <button class="ow-chip" data-i="2" data-pos="4">Caesar beats the Pompeian army at Thapsus.</button>
+            <button class="ow-chip" data-i="3" data-pos="2">Caesar beats Pompey at Pharsalus.</button>
+            <button class="ow-chip" data-i="4" data-pos="5">Caesar crushes the last Pompeian army at Munda.</button>
+            <button class="ow-chip" data-i="5" data-pos="0">The Senate orders Caesar to give up his army.</button>
+        </div>
+        <ol class="ow-line"></ol>
+        <div class="widget-feedback"></div>
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; <strong>Weigh It Yourself</strong></div>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Caesar could have turned back, and Rome's leaders could have let him run for office. Neither side gave way. Who bears more of the blame for the civil war, Caesar or his enemies? Write your answer in your notebook with one reason.</p>
+    </div>
+
+    <div class="optima-widget ow-reveal-w">
+        <div class="widget-kicker">&#127919; TRY IT: Your View</div>
+        <div class="widget-question">Who bears more blame for the civil war?</div>
+        <details class="ow-reveal"><summary>In your notebook, write your view and one reason. Then tap here to see how the lesson bears on three common answers.</summary><div class="ow-reveal-body">Caesar. He crossed the river with an army and made war on Rome. His enemies. They refused to let him run for consul and ordered him to come home as a private man. Both of them. The lesson says neither side wanted to give way, and each thought the other would give way first.</div></details>
+
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <div style="background: #FFFFFF; border-top: 3px solid #0E1C42; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 16px;">&#10145;&#65039; WHAT YOU'LL DO NEXT</div>
+        <div style="display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px;">
+            <div style="min-width: 34px; height: 34px; border-radius: 50%; background: #0E1C42; color: #fff; font-size: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div>
+                <div style="font-size: 18px; color: #0e1c42; margin-bottom: 4px;"><strong>Reading Quiz</strong></div>
+                <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">A short quiz on today's lesson, in Canvas.</div>
+            </div>
+        </div>
+    </div>
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128170; KEEP THIS IN MIND</div>
+        <p style="font-size: 18px; color: #1a2340; line-height: 1.65; margin: 0;">By 45 BC every army that opposed Caesar had been beaten. He held more power than any Roman before him, and the Republic had no name for what he was. What would he do with it? That question would soon be answered in the Senate house. Ask a classmate who they blame, and ask them to give the reason first.</p>
+    </div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; WORLD HISTORY &middot; Quarter 4 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Lesson &middot; Crossing the Rubicon</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</div>
+
+
+<script>
+function speakGloss(e, text) {
+  e.stopPropagation();
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.rate = 0.85;
+    window.speechSynthesis.speak(u);
+  }
+}
+(function () {
+  document.addEventListener('click', function (e) {
+    var gloss = e.target.closest('.gloss');
+    if (gloss && !e.target.closest('.gloss-audio')) {
+      document.querySelectorAll('.gloss.gloss-open').forEach(function (g) { if (g !== gloss) g.classList.remove('gloss-open'); });
+      gloss.classList.toggle('gloss-open');
+    } else if (!e.target.closest('.gloss-tip')) {
+      document.querySelectorAll('.gloss.gloss-open').forEach(function (g) { g.classList.remove('gloss-open'); });
+    }
+  });
+})();
+</script>
+
+<script src="../shared/widgets.js" defer></script>
+</body>
+</html>
